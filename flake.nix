@@ -19,15 +19,15 @@
       assets = {
         "aarch64-darwin" = {
           name = "darwin-arm64";
-          hash = "sha256-4+Jo9Z/c7nYiiAAWS9quzpbLFUsCFADSfhd5EABJyLA=";
+          hash = "sha256-DRHq3f7vct/b0xOEQzB9j71n8Ok/SsAsrUaHsPLvM9M=";
         };
         "aarch64-linux" = {
           name = "linux-aarch64";
-          hash = "sha256-xNjy5KSDF7s3srV2ZYgMQrCMMvNBmbwf9qA+kOzbTMc=";
+          hash = "sha256-rCAiaF/RH+oqLZZIIui8cmemz9agN/QI1Fq+Fgek1kQ=";
         };
         "x86_64-linux" = {
           name = "linux-x86_64";
-          hash = "sha256-9GQ58ZH7k7Jrcb8NBTH9flIlZe3OjsPdjDrE/lqUGBk=";
+          hash = "sha256-ux580XSm0QyUP3u9zw99s630yFyVvA6/frtDW+bpzh0=";
         };
       };
       systems = builtins.attrNames assets;
