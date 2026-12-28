@@ -15,19 +15,19 @@
 
   outputs = { self, nixpkgs }:
     let
-      version = "1.5.1";
+      version = "1.5.3";
       assets = {
         "aarch64-darwin" = {
           name = "darwin-arm64";
-          hash = "sha256-SnbDtOFYd0hhQlsD86E9CuektT9kU0R+PaEl8aFtxj8=";
+          hash = "sha256-Jr6+EPGUeVRw0NZFkRFSvp+4Cgp+XtD9iBK0F3bNcnI=";
         };
         "aarch64-linux" = {
           name = "linux-aarch64";
-          hash = "sha256-7nD4smiI71UGDZUrs07b/dlSPa6XhVaUd1IPG+doqM4=";
+          hash = "sha256-zAjAct2M3+J156wc5HNEACA5BehyQeSXficlRutP/nQ=";
         };
         "x86_64-linux" = {
           name = "linux-x86_64";
-          hash = "sha256-EtQz/b02WHlJW9kiEqc0L1W7OE+Le93LYMPe3LDXZ7A=";
+          hash = "sha256-VBqNt4+slf0IRK1SeWsN2ErQHhR9xzeXPBX71HVuuxA=";
         };
       };
       systems = builtins.attrNames assets;
